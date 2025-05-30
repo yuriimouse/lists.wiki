@@ -17,7 +17,7 @@ Current version: **3.1.1**
 * [Thread Safety](https://github.com/yuriimouse/lists/wiki/Thread-Safety)
 * [Usage Examples](https://github.com/yuriimouse/lists/wiki/Usage-examples)
 * [Error Handling](https://github.com/yuriimouse/lists/wiki/Error-Handling)
-* Contributing
+* [Integration](https://github.com/yuriimouse/lists/wiki/Integration)
 
 ---
 
