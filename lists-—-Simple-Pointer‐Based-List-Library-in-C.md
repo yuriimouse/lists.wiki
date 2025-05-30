@@ -12,7 +12,7 @@ It is designed for projects requiring low-overhead, pointer-based list managemen
 Current version: **3.1.1**
 
 # Table of Contents
-* Installation & Build
+* [Installation & Build](https://github.com/yuriimouse/lists/wiki/Installation-&-Build)
 * API Reference
 * Thread Safety
 * Usage Examples
@@ -21,7 +21,7 @@ Current version: **3.1.1**
 
 ---
 
-If you are new to this library, start with _Installation & Build_ to compile and install. 
+If you are new to this library, start with [Installation & Build](https://github.com/yuriimouse/lists/wiki/Installation-&-Build) to compile and install. 
 Then explore _API Reference_ for detailed function descriptions and _Usage Examples_ for practical usage patterns.
 
 
