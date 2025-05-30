@@ -13,7 +13,7 @@ Current version: **3.1.1**
 
 # Table of Contents
 * [Installation & Build](https://github.com/yuriimouse/lists/wiki/Installation-&-Build)
-* API Reference
+* [API Reference](https://github.com/yuriimouse/lists/wiki/API-Reference)
 * Thread Safety
 * Usage Examples
 * Error Handling
