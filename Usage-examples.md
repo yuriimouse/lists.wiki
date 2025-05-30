@@ -1,5 +1,3 @@
-# Examples
-
 This section demonstrates typical usage patterns of the `lists` library.
 
 ---
