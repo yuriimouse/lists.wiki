@@ -22,6 +22,6 @@ Current version: **3.1.1**
 ---
 
 If you are new to this library, start with [Installation & Build](https://github.com/yuriimouse/lists/wiki/Installation-&-Build) to compile and install. 
-Then explore _API Reference_ for detailed function descriptions and _Usage Examples_ for practical usage patterns.
+Then explore [API Reference](https://github.com/yuriimouse/lists/wiki/API-Reference) for detailed function descriptions and [Usage Examples](https://github.com/yuriimouse/lists/wiki/Usage-examples) for practical usage patterns.
 
 
