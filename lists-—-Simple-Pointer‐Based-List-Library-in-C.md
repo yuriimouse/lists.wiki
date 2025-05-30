@@ -1,0 +1,27 @@
+**lists** is a minimal, efficient, and thread-safe singly-linked list library implemented in pure C. 
+It is designed for projects requiring low-overhead, pointer-based list management with optional thread safety.
+
+# Features
+* Lightweight and minimal implementation
+* Supports thread-safe operations with internal mutex and condition variable
+* Simple API for adding, removing, pushing, and accessing elements
+* Allows user-provided destructors for element cleanup
+* Uses standard C and POSIX threads (pthreads)
+
+# Version
+Current version: **3.1.1**
+
+# Table of Contents
+* Installation & Build
+* API Reference
+* Thread Safety
+* Usage Examples
+* Error Handling
+* Contributing
+
+---
+
+If you are new to this library, start with _Installation & Build_ to compile and install. 
+Then explore _API Reference_ for detailed function descriptions and _Usage Examples_ for practical usage patterns.
+
+
